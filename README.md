@@ -8,7 +8,7 @@ Tu colles ton CV (ou ton profil LinkedIn, Malt, Free-Work). Claude le fait lire 
 
 - **Ton score :** combien de recruteurs sur 30 te rappellent.
 - **Pourquoi les autres non :** les 3 raisons qui se corrigent, et celles qui ne se corrigent pas (années, lieu, stack).
-- **Le haut de ton CV, réécrit**, puis ton score après. Seuls tes faits y figurent ; ce que Claude ne sait pas reste entre crochets, à toi de le remplir.
+- **Le haut de ton CV, réécrit**, puis ton score après. Il arrange (années arrondies au-dessus, statut simplifié, mots-clés) sans inventer de diplôme, de certification, d'employeur, de mission ni de techno ; ce que Claude ne sait pas reste entre crochets, à toi de le remplir.
 - **La suite, si tu veux :** l'appel du recruteur et l'entretien client, joués.
 
 Exemple, sur un profil de test (Java / Angular, 10 ans, Lille, 18 technos à plat, aucun secteur client) : **2 sur 30** au départ, **3 sur 30** après les crochets remplis, **8 sur 30** en écrivant une mobilité vers Paris qui était vraie.
