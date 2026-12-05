@@ -7,11 +7,11 @@ Tu colles ton CV (ou ton profil LinkedIn, Malt, Free-Work). Claude le fait lire 
 ## Ce que tu obtiens
 
 - **Ton score :** combien de recruteurs sur 30 te rappellent.
-- **Pourquoi les autres non :** les 3 raisons qui se corrigent, et celles qui ne se corrigent pas (années, lieu, stack).
+- **Pourquoi les autres non :** les 3 raisons qui se corrigent, et celles qui ne se corrigent pas (années, lieu, stack, anglais trop faible).
 - **Le haut de ton CV, réécrit**, puis ton score après. Il arrange (années arrondies au-dessus, statut simplifié, mots-clés) sans inventer de diplôme, de certification, d'employeur, de mission ni de techno ; ce que Claude ne sait pas reste entre crochets, à toi de le remplir.
 - **La suite, si tu veux :** l'appel du recruteur et l'entretien client, joués.
 
-Exemple, sur un profil de test (Java / Angular, 10 ans, Lille, 18 technos à plat, aucun secteur client) : **2 sur 30** au départ, **3 sur 30** après les crochets remplis, **8 sur 30** en écrivant une mobilité vers Paris qui était vraie.
+Exemple, sur un profil de test (Java / Angular, 10 ans, Lille, 18 technos à plat, aucun secteur client) : **2 sur 30** au départ, **3 sur 30** après les crochets remplis, davantage en écrivant une mobilité vers Paris qui était vraie.
 
 ## Installer
 
@@ -44,6 +44,6 @@ Tu corriges ton CV, tu le recolles : Claude rejoue les mêmes 30 et te donne les
 
 ## Et après
 
-Le skill est gratuit. Si ton score reste bas ou si tu bloques à l'appel ou à l'entretien, envoie en DM sur [Instagram](https://www.instagram.com/techwithjohann/) ton score avant / après, tes années et ta date de dispo : Johann te répond.
+Le skill est gratuit. Envoie sur [Instagram](https://www.instagram.com/techwithjohann/) ton métier, tes années et ton score : Johann te dit le TJM à viser.
 
 Licence MIT : [`LICENSE`](LICENSE). Les versions sont dans les [releases](https://github.com/JohannHospice/claude-skills/releases).

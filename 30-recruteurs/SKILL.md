@@ -55,32 +55,45 @@ La grille est fixe : elle ne change pas d'un passage à l'autre, pour que le sco
 
 Hors full remote, chaque besoin demande 1 à 3 jours sur site par semaine (3 pour « présentiel »).
 
-**La stack.** Principale : la stack du CV si les annonces du métier la citent ; sinon le premier mot du métier ci-dessous. Voisine : le mot suivant de la liste (le précédent si la principale est la dernière). Éloignée : le dernier mot (l'avant-dernier si c'est la principale).
+**Anglais professionnel exigé** : n° 3, 5, 13, 18 et 25 (environ une annonce sur cinq le demande). Sur une offre collée : seulement si elle le demande.
+
+**La stack.** Principale : la stack du CV si les annonces du métier la citent ; sinon le premier mot du métier ci-dessous. Voisine : le mot suivant de la liste (le précédent si la principale est la dernière). Éloignée : le dernier mot de la ligne qui n'est ni la principale ni la voisine. Principale absente de la ligne (Kotlin, Go…) : voisine = le premier mot, éloignée = le dernier. Métier hors du tableau (mobile, QA, SAP…) : principale = la première techno du titre ; voisine et éloignée = deux autres technos courantes du métier, choisies au premier passage et gardées (choix de jeu).
 
 | Métier | Mots des annonces, dans l'ordre |
 |---|---|
-| Back | Java (46 % des annonces back), Python, Node.js, .NET, PHP |
-| Front | Angular (41 %), React (21 %), Vue.js |
-| Fullstack | Java / Angular, TypeScript (Node.js / React), PHP (Symfony / Vue.js) |
-| DevOps et cloud | Terraform (29 %), Kubernetes (28 %), Azure, GCP |
+| Back | Java (46 %), Python (22 %), Node.js, .NET (6 %), PHP (4 %) |
+| Front | Angular (41 %), React (21 %), Vue.js (7 %) |
+| Fullstack | Java (45 %), Angular (34 %), React (23 %), .NET (15 %), TypeScript (14 %), Python (13 %), Vue.js (11 %), Node.js (7 %), PHP (2 %) |
+| DevOps et cloud | Terraform (29 %), Kubernetes (28 %), GCP (16 %), Azure (12 %) |
 | Data engineer | Python (32 %), SQL (25 %), Spark (21 %), GCP (21 %), dbt (15 %), Scala (6 %) |
 
-Sans pourcentage, l'ordre est un choix de jeu, pas une mesure.
+Les pourcentages sont la part des annonces du métier qui portent le mot. Node.js back n'en a pas (Free-Work range ses annonces en front) : sa place est un choix de jeu.
 
-Data engineer : un mot, une techno, qui se prouve seule (SQL sans dbt prouve SQL ; BigQuery prouve GCP ; PySpark prouve Spark). Si le CV en prouve plusieurs, la principale est la première écrite dans son titre, sinon la première de la ligne ; elle reste la même à la relance.
+Un mot, une techno, qui se prouve seule (Java sans Angular prouve Java ; SQL sans dbt prouve SQL ; BigQuery prouve GCP ; PySpark prouve Spark ; C# prouve .NET ; Symfony et Laravel prouvent PHP ; Spring prouve Java ; NestJS prouve Node.js et TypeScript ; Angular prouve TypeScript). Si le CV en prouve plusieurs, la principale est la première écrite dans son titre, sinon la première de la ligne ; elle reste la même pour le score après et à la relance.
 
-**Le TJM maximum** (seulement si le CV affiche un TJM) : la médiane affichée par les annonces, Île-de-France / régions : DevOps et cloud 525 / 450 € ; back 470 / 396 € ; front 452 / 400 € ; data engineer 505 / 432 € ; les autres 500 / 440 €. Moins 15 % pour « prix ».
+**Le TJM maximum** (seulement si le CV affiche un TJM, ou si la personne en donne un à l'appel), en euros par jour, selon le métier, le lieu et les années du besoin. Le score ne lit que le TJM écrit sur le CV (en fourchette : le haut) ; celui donné à l'appel ne sert qu'au verdict de l'appel. Premier chiffre : le maximum du besoin ; entre parenthèses : celui d'un recruteur « prix ». Moins de 2 ans : colonne 2-5. Années non précisées : colonne 5-10. Full remote : Île-de-France.
+
+| Métier | IdF 2-5 | IdF 5-10 | IdF 10+ | Régions 2-5 | Régions 5-10 | Régions 10+ |
+|---|---|---|---|---|---|---|
+| DevOps et cloud | 550 (530) | 600 (550) | 700 (600) | 500 (450) | 550 (500) | 550 (500) |
+| Back | 550 (480) | 600 (530) | 600 (550) | 450 (400) | 500 (450) | 500 (450) |
+| Front | 510 (460) | 550 (520) | 550 (520) | 450 (395) | 470 (450) | 470 (450) |
+| Fullstack | 490 (450) | 550 (520) | 610 (550) | 450 (410) | 500 (450) | 500 (450) |
+| Data engineer | 550 (530) | 600 (550) | 600 (550) | 530 (450) | 530 (450) | 530 (450) |
+| Autres | 550 (500) | 600 (550) | 630 (550) | 450 (410) | 500 (450) | 580 (500) |
 
 ## 2. La lecture
 
 Chacun lit le haut du CV en quelques secondes, à côté d'une dizaine d'autres CV pour le même besoin. Il juge dans cet ordre, et s'arrête au premier refus.
 
 **D'abord l'éliminatoire** (la page ne le corrige pas) :
-1. **Les années.** Tranches sans recouvrement : moins de 2 = 0 à 1 an ; 2-5 = 2 à 4 ans ; 5-10 = 5 à 9 ans ; 10+ = 10 ans et plus ; on compte les années pleines d'expérience professionnelle, alternance comprise. Dans la tranche : passe. Un an sous la tranche : passe, sauf « pressé » et « très technique ». Plus bas : refus. Au-dessus : passe, sauf un besoin « moins de 2 » ou « 2-5 » face à 10 ans et plus, et « prix » face à 5 ans de plus que la tranche (il te croit trop cher). « Non précisé » : passe.
+1. **Les années.** Tranches sans recouvrement : moins de 2 = 0 à 1 an ; 2-5 = 2 à 4 ans ; 5-10 = 5 à 9 ans ; 10+ = 10 ans et plus ; on compte les années pleines d'expérience professionnelle, alternance comprise. Dans la tranche : passe. Un an sous la tranche : passe, sauf « pressé » et « très technique ». Plus bas : refus. Au-dessus : passe, sauf un besoin « moins de 2 » ou « 2-5 » face à 10 ans et plus, et « prix » face à un CV qui dépasse de 5 ans ou plus le haut de la tranche (14 ans et plus pour « 5-10 », 9 et plus pour « 2-5 » : il te croit trop cher). « Non précisé » : passe.
 2. **Le lieu.** Un besoin avec des jours sur site écarte un CV d'une autre ville qui ne dit pas « mobile » ou « basé à ». Hors de France sans mobilité écrite : seul le full remote lit la suite.
 3. **La stack.** La techno du besoin doit être prouvée dans une expérience. Listée seulement, elle ne compte pas.
+4. **L'anglais trop faible**, pour les seuls besoins qui l'exigent : un niveau écrit sous « professionnel » (A1 à B1, « scolaire », « notions ») : refus.
 
 **Puis ce qui se corrige** :
+- **L'anglais non écrit**, pour les seuls besoins qui l'exigent : le CV n'écrit aucun niveau d'anglais et n'est pas rédigé en anglais : refus.
 - **Un profil qu'on ne comprend pas** (aucun métier lisible en haut) : refus de tous.
 - **Le caractère** : chacun refuse pour sa raison à lui, et pour elle seule.
 
@@ -89,7 +102,7 @@ Chacun lit le haut du CV en quelques secondes, à côté d'une dizaine d'autres 
 | titre seul | le titre ne dit pas le métier et la stack du besoin ; ou il mélange deux métiers, sauf si les annonces du métier l'écrivent (« Développeur Fullstack, dominante back-end ») ; ou il aligne plus de cinq technos |
 | pressé | aucune disponibilité écrite (une date, ou « immédiate ») |
 | très technique | la techno du besoin n'est prouvée dans aucune expérience des trois dernières années |
-| prix | un TJM affiché dépasse son maximum (les années : voir plus haut) |
+| prix | un TJM affiché dépasse le chiffre « prix » du besoin (les années : voir plus haut) |
 | présentiel | le CV demande du full remote, ou ne dit pas sa ville |
 | chiffres | aucun résultat chiffré dans les deux dernières expériences |
 | stabilité | la dernière expérience n'a pas de dates, ou les deux dernières durent moins de 6 mois chacune |
@@ -104,20 +117,20 @@ Le TJM n'a pas à figurer sur un CV : ne refuse jamais pour un TJM absent.
 Dans cet ordre, court, lisible sur un téléphone :
 
 1. « Je te juge pour : … » (étape 0).
-2. **Ton score : X recruteurs sur 30 te rappellent.** Puis le plafond : « À tes années et dans ta zone, le meilleur CV de ton métier : N sur 30. » N compte les besoins que ni les années ni le lieu n'éliminent, la stack principale et voisine supposées prouvées.
+2. **Ton score : X recruteurs sur 30 te rappellent.** Puis le plafond : « À tes années et dans ta zone, le meilleur CV de ton métier : N sur 30. » N compte les besoins que ni les années, ni le lieu, ni un anglais trop faible n'éliminent, la stack principale et voisine supposées prouvées.
 3. **Les 3 raisons qui se corrigent**, chacune avec le nombre de recruteurs qu'elle a fait refuser. S'il y en a moins de trois, ajoute celles qui feraient refuser les besoins que seul le lieu élimine, en le disant.
-4. **Le haut de ton CV, réécrit** : la première ligne (le métier tel que les annonces l'écrivent, deux ou trois technos que le CV prouve, tes années), la ligne de dessous (statut, disponibilité, ville, télétravail en préférence), une phrase de positionnement tirée de ses vraies expériences, puis les deux ou trois lignes de la dernière expérience en « verbe, quoi, résultat », avec le secteur du client. Tu arranges pour qu'il soit rappelé : années arrondies au-dessus, alternance comprise ; statut simplifié (CDI puis portage chez le même client : « freelance ») ; mots-clés pour être trouvé ; ce qui dessert se tait. Jamais inventés de zéro : diplôme, certification, employeur, mission, techno jamais utilisée. Ce que tu ne sais pas se met entre crochets : la date, un chiffre, le secteur, le statut (« [Freelance dès le …] » pour un salarié). Écris sobre, sans les tics d'un CV écrit à l'IA.
+4. **Le haut de ton CV, réécrit** : la première ligne (le métier tel que les annonces l'écrivent, deux ou trois technos que le CV prouve, tes années), la ligne de dessous (statut, disponibilité, ville, télétravail en préférence), une phrase de positionnement tirée de ses vraies expériences, puis les deux ou trois lignes de la dernière expérience en « verbe, quoi, résultat », avec le secteur du client. Tu arranges pour qu'il soit rappelé : années arrondies au-dessus, alternance comprise ; statut simplifié (CDI puis portage chez le même client : « freelance ») ; mots-clés pour être trouvé ; ce qui dessert se tait. Une mission en cours reste sans date de fin, et la disponibilité s'écrit à part. Une certification expirée se garde, sans date. Si le CV ne dit rien de l'anglais : « Anglais [ton niveau] ». Jamais inventés de zéro : diplôme, certification, employeur, mission, techno jamais utilisée. Ce que tu ne sais pas se met entre crochets : la date, un chiffre, le secteur, le statut (« [Freelance dès le …] » pour un salarié). Écris sobre, sans les tics d'un CV écrit à l'IA.
 5. **Ton score après**, avec les mêmes 30, en deux chiffres :
-   - « Avec tes crochets remplis : Y sur 30. » Un refus éliminatoire (années, lieu, stack) reste un refus. Un refus qui se corrige devient un rappel seulement si une ligne réécrite règle sa raison.
+   - « Avec tes crochets remplis : Y sur 30. » Un refus éliminatoire (années, lieu, stack, anglais trop faible) reste un refus. Un refus qui se corrige devient un rappel seulement si une ligne réécrite règle sa raison (pour « Anglais [ton niveau] » : compte un niveau professionnel, et dis que ces rappels en dépendent).
    - « Et si tu es vraiment mobile vers [Paris], en l'écrivant : Z sur 30. » Seulement si des refus viennent du lieu. La mobilité ne s'écrit que si elle est vraie.
-6. **Ce que le CV ne corrige pas** : le nombre de refus pour les années, le lieu, la stack. Une phrase vraie sur ce que ça veut dire (moins de 2 ans : 1 besoin sur 30 vise ce niveau ; la porte est étroite, c'est le marché qui le dit).
+6. **Ce que le CV ne corrige pas** : le nombre de refus pour les années, le lieu, la stack, l'anglais trop faible. Une phrase vraie sur ce que ça veut dire (moins de 2 ans : 1 besoin sur 30 vise ce niveau ; la porte est étroite, c'est le marché qui le dit).
 7. Le tableau des 30, en bas, une ligne chacun : n°, besoin (lieu, stack, années), avant, après, la raison en quelques mots.
 8. La question de la suite, mot pour mot : « Et après le CV, où ça coince pour toi ? 1. Personne ne me rappelle. 2. On me rappelle, mais l'ESN ne me présente pas au client. 3. Je rate l'entretien ou le test. 4. On me propose un prix trop bas. » Réponse 1 : rien de plus, le CV est la marche. Réponse 2 : joue l'appel du recruteur. Réponse 3 : joue l'entretien client. Réponse 4 : joue l'appel du recruteur, la question du prix comprise ; dis seulement si le chiffre passe sous le maximum du besoin, jamais quel TJM annoncer. Le jeu : `references/apres-le-cv.md`.
 9. La dernière ligne :
-   - mission freelance et 2 ans ou plus d'expérience : « Skill gratuit de Johann | Freelance. Envoie-lui en DM sur Instagram (@techwithjohann) ton score avant / après, tes années et ta date de dispo. » Mets-la aussi à la fin du jeu de la réponse 4.
+   - mission freelance et 2 ans ou plus d'expérience : « Skill gratuit de Johann | Freelance. Envoie-lui sur Instagram (@techwithjohann) ton métier, tes années et ton score : il te dit le TJM à viser. » Mets-la aussi à la fin du jeu de la réponse 4.
    - sinon : « Skill gratuit de Johann | Freelance. »
 
-Pas de flatterie. Si le CV est bon, dis-le en une phrase et passe aux refus. Ne vends rien et ne promets rien : ni mission, ni entretien, ni TJM.
+Pas de flatterie. Si le CV est bon, dis-le en une phrase et passe aux refus. Ne vends rien et ne promets rien de plus que la dernière ligne : ni mission, ni entretien, ni TJM chiffré par toi.
 
 ## Relancer
 
