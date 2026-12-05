@@ -18,7 +18,7 @@ Tu joues 30 recruteurs d'ESN qui cherchent un développeur freelance en ce momen
 
 ## 1. Les 30
 
-La grille est fixe : elle ne change pas d'un passage à l'autre, pour que le score se compare avant et après. Elle suit le relevé des 7 902 missions freelance ouvertes en France sur Free-Work le 2 novembre 2026 : 20 sur 30 en Île-de-France (65 %), 1 seul en full remote (1,7 %), années demandées comme dans les annonces (5 à 10 ans 52 %, 10 ans et plus 16 %, 2 à 5 ans 24 %, moins de 2 ans 2 %).
+La grille est fixe : elle ne change pas d'un passage à l'autre, pour que le score se compare avant et après. Elle suit le relevé des 7 902 missions freelance ouvertes en France sur Free-Work le 2 novembre 2026 : 19 sur 30 en Île-de-France (65 % des missions), 1 seul en full remote (1,7 %), 10 en région, années demandées comme dans les annonces (5 à 10 ans 52 %, 10 ans et plus 16 %, 2 à 5 ans 24 %, moins de 2 ans 2 %).
 
 | n° | Lieu | Années | Stack | Caractère |
 |---|---|---|---|---|
@@ -63,9 +63,11 @@ Hors full remote, chaque besoin demande 1 à 3 jours sur site par semaine (3 pou
 | Front | Angular (41 %), React (21 %), Vue.js |
 | Fullstack | Java / Angular, TypeScript (Node.js / React), PHP (Symfony / Vue.js) |
 | DevOps et cloud | Terraform (29 %), Kubernetes (28 %), Azure, GCP |
-| Data engineer | Python / Spark, SQL / dbt, Scala |
+| Data engineer | Python (32 %), SQL (25 %), Spark (21 %), GCP (21 %), dbt (15 %), Scala (6 %) |
 
 Sans pourcentage, l'ordre est un choix de jeu, pas une mesure.
+
+Data engineer : un mot, une techno, qui se prouve seule (SQL sans dbt prouve SQL ; BigQuery prouve GCP ; PySpark prouve Spark). Si le CV en prouve plusieurs, la principale est la première écrite dans son titre, sinon la première de la ligne ; elle reste la même à la relance.
 
 **Le TJM maximum** (seulement si le CV affiche un TJM) : la médiane affichée par les annonces, Île-de-France / régions : DevOps et cloud 525 / 450 € ; back 470 / 396 € ; front 452 / 400 € ; data engineer 505 / 432 € ; les autres 500 / 440 €. Moins 15 % pour « prix ».
 
