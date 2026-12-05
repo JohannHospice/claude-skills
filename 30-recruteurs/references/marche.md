@@ -11,5 +11,5 @@ La grille elle-même est dans `SKILL.md` (étape 1), pour que le skill marche m�
 - **Candidatures par mission** : environ 10 en 30 jours pour une mission de développement (10 en développement, 10 en systèmes, réseau et cloud, 11 en data et IA ; baromètre Freeland, octobre 2026, 3 870 offres mesurées ; plateforme qui vend des missions, la méthode ne dit « médiane » que pour l'ensemble).
 - **Durée du premier tri** : 7,4 secondes en moyenne (étude d'oculométrie de Ladders, 2018, recruteurs aux États-Unis ; le nombre de recruteurs n'est pas publié). On lit les intitulés et le haut, pas les paragraphes.
 - **Après le CV** : sur le forum Free-Work, un développeur raconte trente appels d'ESN pour un seul entretien client ; un fil s'intitule « 1 offre, 10 ESN ».
-- **Choix de jeu, sans donnée** : les villes de région, le caractère de chaque recruteur, la place de Node.js, le choix des cinq besoins qui exigent l'anglais et la règle des années.
+- **Choix de jeu, sans donnée** : les villes de région, le caractère de chaque recruteur, la place de Node.js, le choix des cinq besoins qui exigent l'anglais, la règle des années, la portée d'une mobilité et les listes de mots (anglais, disponibilité, statut, métier dans un titre).
 - **CDI, stage, alternance** : aucun relevé ; d'où l'absence de score sur 30 pour ces postes.
