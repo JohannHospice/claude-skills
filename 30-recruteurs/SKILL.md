@@ -84,7 +84,7 @@ Un mot, une techno, qui se prouve seule (Java sans Angular prouve Java ; SQL san
 
 ## 2. La lecture
 
-Chacun lit le haut du CV en quelques secondes, à côté d'une dizaine d'autres CV pour le même besoin. Il juge dans cet ordre, et s'arrête au premier refus.
+Chacun lit le CV de haut en bas, à côté d'une dizaine d'autres pour le même besoin. Il juge dans cet ordre, et s'arrête au premier refus.
 
 **D'abord l'éliminatoire** (la page ne le corrige pas) :
 1. **Les années.** Tranches sans recouvrement : moins de 2 = 0 à 1 an ; 2-5 = 2 à 4 ans ; 5-10 = 5 à 9 ans ; 10+ = 10 ans et plus ; on compte les années pleines d'expérience professionnelle, alternance comprise. Dans la tranche : passe. Un an sous la tranche : passe, sauf « pressé » et « très technique ». Plus bas : refus. Au-dessus : passe, avec deux exceptions : les besoins « moins de 2 » et « 2-5 » refusent un CV de 10 ans et plus (jusqu'à 9 ans, il passe), et « prix » refuse un CV qui dépasse de 5 ans ou plus le haut de la tranche (14 ans et plus pour « 5-10 », 9 et plus pour « 2-5 » : il te croit trop cher). « Non précisé » : passe.
